@@ -2,7 +2,7 @@
 
 I built this n8n workflow to see what actually goes into B2B outbound prep for Consumer Packaged Goods (CPG) companies. Instead of manually researching brands and writing cold emails from scratch, I put together a first version that reads a list of companies from Google Sheets, gathers basic context, writes a short brief, and saves a draft email in Gmail so I can review it before sending.
 
-[View the Google Sheet & Dashboard (Read-Only)](PASTE_YOUR_GOOGLE_SHEET_LINK)
+[View the Google Sheet & Dashboard (Read-Only)](https://docs.google.com/spreadsheets/d/1-k9YbFt10pa8FZpD41N6fLqtH24zIwrWwXYZrUecI8Y/edit?usp=sharing)
 
 ![Workflow Canvas](workflow-canvas.jpg)
 
